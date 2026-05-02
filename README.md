@@ -10,7 +10,7 @@ Click **Use this template** on GitHub to create your own wiki repo, then follow 
 
 ```
 wiki/
-├── AGENT.md              # AI instructions — read this first
+├── CLAUDE.md              # AI instructions — read this first
 ├── daily/                # Daily task lists
 │   ├── YYYY-MM-DD.md
 │   ├── backlog.md        # Undated near-term items
@@ -27,7 +27,7 @@ wiki/
 
 ## How It Works
 
-`AGENT.md` is loaded as system context at the start of every AI session. It tells the assistant:
+`CLAUDE.md` is loaded as system context at the start of every AI session. It tells the assistant:
 - What each folder is for
 - How to format daily files
 - How to carry forward incomplete todos
@@ -37,4 +37,4 @@ Your wiki grows with you. The AI writes to it, reads from it, and keeps it consi
 
 ## Compatibility
 
-Works with any LLM that accepts a system prompt. `AGENT.md` is provider-agnostic. Named `AGENT.md` by default; rename to `CLAUDE.md`, `SYSTEM.md`, etc. to match your tooling.
+Works with any LLM that accepts a system prompt. `CLAUDE.md` is provider-agnostic. Named `CLAUDE.md` by default; rename to `CLAUDE.md`, `SYSTEM.md`, etc. to match your tooling.

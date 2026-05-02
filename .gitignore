@@ -1,0 +1,8 @@
+# Local-only files
+*.local.md
+.DS_Store
+
+# Large media (store externally if needed)
+sources/*.mp4
+sources/*.mp3
+sources/*.mov
